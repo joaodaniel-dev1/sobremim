@@ -49,7 +49,7 @@ caixas.forEach((c, i) => {
 progresso()
 
 // Busca nas áreas
-if ($('#q')) $('#q').oninput = (e) => document.querySelectorAll('article.area').forEach((a) => {
+if ($('#q')) $('#q').oninput = (e) => document.querySelectorAll('details.area').forEach((a) => {
   a.style.display = a.textContent.toLowerCase().includes(e.target.value.toLowerCase()) ? '' : 'none'
 })
 
