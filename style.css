@@ -265,7 +265,7 @@ main:has(.portfolio-hero){width:100%;max-width:none;padding:0;overflow-x:clip}
 .portfolio-hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);align-items:center;gap:46px;max-width:1180px;margin:0 auto}
 .portfolio-copy{max-width:670px}
 .portfolio-eyebrow{display:block;color:var(--gold);font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-.portfolio-copy h1{max-width:690px;margin:14px 0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.4rem,5vw,4.2rem);font-weight:500;line-height:1.04;letter-spacing:-.035em}
+.portfolio-copy h1{max-width:690px;margin:14px 0;font-family:"Spectral",Georgia,serif;font-size:26px;font-weight:600;line-height:1.35;letter-spacing:0}
 .portfolio-copy h1{color:#f7f2dd}
 .portfolio-copy p{max-width:610px;color:#d0d7e3;font-size:1.04rem;line-height:1.7}
 .portfolio-hero .perfil-area{width:min(320px,100%);margin:0 auto}
@@ -275,7 +275,7 @@ main:has(.portfolio-hero){width:100%;max-width:none;padding:0;overflow-x:clip}
 .portfolio-intro{padding:42px 24px;background:#24324a;color:#edf2ff}
 .portfolio-intro-inner{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:32px;max-width:980px;margin:0 auto}
 .portfolio-intro .portfolio-eyebrow{color:#9fc4ff}
-.portfolio-intro h2,.portfolio-section-heading h2{margin:8px 0 0;font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;font-weight:500;line-height:1.18}
+.portfolio-intro h2,.portfolio-section-heading h2{margin:8px 0 0;font-family:"Spectral",Georgia,serif;font-size:1.6rem;font-weight:500;line-height:1.18}
 .portfolio-intro p{margin:0;color:#c6d0df;font-size:.88rem;line-height:1.65}
 .portfolio-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;justify-items:center;padding:24px max(24px,calc((100vw - 900px)/2));background:#292f31;color:#f6f1d8;text-align:center}
 .portfolio-highlights article{display:grid;gap:2px}
@@ -298,6 +298,7 @@ main:has(.portfolio-hero){width:100%;max-width:none;padding:0;overflow-x:clip}
 @media(max-width:900px){.portfolio-hero-inner{grid-template-columns:minmax(0,1fr) minmax(240px,.75fr);gap:24px}.portfolio-intro-inner{grid-template-columns:1fr 1fr}.portfolio-intro-inner>div{grid-column:1/-1}.resume-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.portfolio-hero{padding-top:38px;padding-bottom:42px}.portfolio-hero-inner{grid-template-columns:1fr;gap:26px}.portfolio-copy h1{font-size:clamp(2.25rem,12vw,3.2rem)}.portfolio-hero .perfil-area{max-width:300px}.portfolio-hero .foto{width:220px;height:220px}.portfolio-intro-inner{grid-template-columns:1fr;gap:18px}.portfolio-intro-inner>div{grid-column:auto}.portfolio-highlights{gap:10px;padding-top:20px;padding-bottom:20px}.portfolio-highlights strong{font-size:1.25rem}.portfolio-highlights span{font-size:.67rem}.resume-grid{grid-template-columns:1fr}.portfolio-section-heading{align-items:flex-start;flex-direction:column}}
 @media(max-width:650px){.portfolio-hero .perfil-area .foto{width:220px;height:220px}}
+@media(max-width:650px){.portfolio-copy h1{font-size:26px}}
 
 @media(max-width:760px){
   .principal{flex-wrap:nowrap;gap:6px;padding-top:8px;padding-bottom:8px}
