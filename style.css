@@ -30,6 +30,7 @@ section{padding:48px 0;scroll-margin-top:80px}
 .section-head p{color:var(--muted);max-width:550px;margin:0}
 .kicker{font-size:.75rem;color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.areas-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .area{padding:0;overflow:hidden;transition:.2s}
 .area:hover{transform:translateY(-3px);border-color:#6475b7}
 .area>summary{display:block;padding:18px;cursor:pointer;list-style:none;color:var(--text)}
@@ -40,6 +41,9 @@ section{padding:48px 0;scroll-margin-top:80px}
 .num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#c78d2c22;color:var(--gold);font-weight:800}
 .tag{font-size:.75rem;color:var(--cyan);border:1px solid #72a7ff55;padding:4px 9px;border-radius:99px}
 .area-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:14px 0;border-radius:12px}
+.areas-grid .area-image{aspect-ratio:1/1}
+@media(max-width:1000px){.areas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.areas-grid .area-image{aspect-ratio:4/3}}
 .area h3{font-size:1.25rem;margin:14px 0 6px}
 .area p{color:var(--muted);margin:0 0 12px}
 .area-open{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--cyan);font-size:.85rem;font-weight:700}
