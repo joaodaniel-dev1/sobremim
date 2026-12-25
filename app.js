@@ -1,16 +1,27 @@
-const ler = (k, padrao) => { try { return JSON.parse(localStorage.getItem('r27:' + k)) ?? padrao } catch { return padrao } }
-const gravar = (k, v) => { try { localStorage.setItem('r27:' + k, JSON.stringify(v)) } catch {} }
+const ler = (k, padrao) => {
+  try {
+    return JSON.parse(localStorage.getItem('r27:' + k)) ?? padrao
+  } catch {
+    return padrao
+  }
+}
+const gravar = (k, v) => {
+  try {
+    localStorage.setItem('r27:' + k, JSON.stringify(v))
+  } catch {}
+}
 const $ = (s) => document.querySelector(s)
 
 // Tema claro/escuro com preferência salva
 const preferenciaTemaSalva = ler('tema', 'sistema')
-let preferenciaTema = ['claro', 'escuro', 'sistema'].includes(preferenciaTemaSalva) ? preferenciaTemaSalva : 'sistema'
+let preferenciaTema = ['claro', 'escuro', 'sistema'].includes(preferenciaTemaSalva)
+  ? preferenciaTemaSalva
+  : 'sistema'
 const preferirClaro = window.matchMedia('(prefers-color-scheme: light)')
 function aplicarTema() {
   document.documentElement.dataset.theme = preferenciaTema
-  document.documentElement.dataset.colorScheme = preferenciaTema === 'sistema'
-    ? (preferirClaro.matches ? 'claro' : 'escuro')
-    : preferenciaTema
+  document.documentElement.dataset.colorScheme =
+    preferenciaTema === 'sistema' ? (preferirClaro.matches ? 'claro' : 'escuro') : preferenciaTema
   document.querySelectorAll('[data-theme-option]').forEach((button) => {
     button.setAttribute('aria-pressed', String(button.dataset.themeOption === preferenciaTema))
   })
@@ -26,7 +37,8 @@ preferirClaro.addEventListener('change', () => {
   if (preferenciaTema === 'sistema') aplicarTema()
 })
 aplicarTema()
-const traduzirUI = (texto) => window.RoadmapI18n.translate(texto, document.documentElement.lang === 'en' ? 'en' : 'pt')
+const traduzirUI = (texto) =>
+  window.RoadmapI18n.translate(texto, document.documentElement.lang === 'en' ? 'en' : 'pt')
 
 // Caixas de marcação e barra de progresso
 const caixas = [...document.querySelectorAll('input[type=checkbox]')]
@@ -44,29 +56,51 @@ function progresso() {
 caixas.forEach((c, i) => {
   const k = c.dataset.k || 'm' + i
   c.checked = ler(k, false)
-  c.onchange = () => { gravar(k, c.checked); progresso() }
+  c.onchange = () => {
+    gravar(k, c.checked)
+    progresso()
+  }
 })
 progresso()
 
 // Busca nas áreas
-if ($('#q')) $('#q').oninput = (e) => document.querySelectorAll('details.area').forEach((a) => {
-  a.style.display = a.textContent.toLowerCase().includes(e.target.value.toLowerCase()) ? '' : 'none'
-})
+if ($('#q'))
+  $('#q').oninput = (e) =>
+    document.querySelectorAll('details.area').forEach((a) => {
+      a.style.display = a.textContent.toLowerCase().includes(e.target.value.toLowerCase())
+        ? ''
+        : 'none'
+    })
 
 // Foco de 50 minutos e horas da semana
 if ($('#tm')) {
-  let t, horas = ler('h', 0)
-  const mostrar = () => { $('#hrs').textContent = horas; gravar('h', horas) }
-  const parar = () => { clearInterval(t); t = null; $('#tm').textContent = traduzirUI('Iniciar foco de 50 min') }
-  $('#plus').onclick = () => { horas++; mostrar() }
-  $('#zero').onclick = () => { horas = 0; mostrar() }
+  let t,
+    horas = ler('h', 0)
+  const mostrar = () => {
+    $('#hrs').textContent = horas
+    gravar('h', horas)
+  }
+  const parar = () => {
+    clearInterval(t)
+    t = null
+    $('#tm').textContent = traduzirUI('Iniciar foco de 50 min')
+  }
+  $('#plus').onclick = () => {
+    horas++
+    mostrar()
+  }
+  $('#zero').onclick = () => {
+    horas = 0
+    mostrar()
+  }
   $('#tm').onclick = () => {
     if (t) return parar()
     const fim = Date.now() + 3000000
     $('#tm').textContent = 'Parar'
     t = setInterval(() => {
       const r = Math.max(0, Math.round((fim - Date.now()) / 1000))
-      $('#clk').textContent = String(Math.floor(r / 60)).padStart(2, '0') + ':' + String(r % 60).padStart(2, '0')
+      $('#clk').textContent =
+        String(Math.floor(r / 60)).padStart(2, '0') + ':' + String(r % 60).padStart(2, '0')
       if (!r) parar()
     }, 500)
   }
@@ -78,8 +112,12 @@ if ($('#tm')) {
 }
 // Foto de perfil: clique no círculo para trocar
 if ($('#arquivo')) {
-  const img = $('#foto'), salva = ler('foto', null)
-  img.onerror = () => { img.hidden = true; $('#vazia').hidden = false }
+  const img = $('#foto'),
+    salva = ler('foto', null)
+  img.onerror = () => {
+    img.hidden = true
+    $('#vazia').hidden = false
+  }
   img.src = salva || 'fotos/perfil.jpg'
   $('#arquivo').onchange = async (e) => {
     try {
@@ -93,6 +131,8 @@ if ($('#arquivo')) {
       img.hidden = false
       $('#vazia').hidden = true
       gravar('foto', img.src)
-    } catch { alert('Use uma imagem JPG ou PNG.') }
+    } catch {
+      alert('Use uma imagem JPG ou PNG.')
+    }
   }
 }

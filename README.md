@@ -12,5 +12,7 @@ Abra `index.html` no navegador ou sirva esta pasta com um servidor local.
 - `style.css`: estilos compartilhados.
 - `menu.js` e `app.js`: navegação e interações.
 - `src/utils/i18n.js`: traduções compartilhadas.
-- `fotos/`: imagens usadas pelo site.
- 
+- `areas/` e `fotos/`: imagens usadas pelo site.
+
+Os arquivos de imagem desta pasta são cópias locais dos assets do projeto React,
+para que a versão HTML possa ser servida separadamente.
