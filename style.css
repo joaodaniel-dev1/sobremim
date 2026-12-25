@@ -257,8 +257,9 @@ body{background:radial-gradient(ellipse at 80% -10%,#28356a 0,transparent 40%),v
 @media(max-width:1000px){.ai-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.ai-project-grid{grid-template-columns:1fr}.ai-project-head{align-items:flex-start;flex-direction:column}}
 
-.portfolio-hero,.portfolio-intro,.portfolio-highlights{width:100vw;margin-left:calc(50% - 50vw)}
-main:has(.portfolio-hero){overflow-x:clip}
+.portfolio-hero,.portfolio-intro,.portfolio-highlights{width:100%;margin-left:0}
+main:has(.portfolio-hero){width:100%;max-width:none;padding:0;overflow-x:clip}
+.portfolio-resume,.portfolio-publications,#categorias{width:100%;max-width:1180px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
 .portfolio-hero{position:relative;overflow:hidden;padding:54px max(24px,calc((100vw - 1180px)/2)) 60px;background:linear-gradient(110deg,#0b1020f2 0%,#10182ce8 50%,#16233dcc 100%)}
 .portfolio-hero:before{position:absolute;inset:0;background:radial-gradient(ellipse at 77% 20%,#46638a55,transparent 52%);content:"";pointer-events:none}
 .portfolio-hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);align-items:center;gap:46px;max-width:1180px;margin:0 auto}
@@ -271,11 +272,11 @@ main:has(.portfolio-hero){overflow-x:clip}
 .portfolio-hero .perfil{margin:0 auto}
 .portfolio-hero .foto{width:260px;height:260px;margin:0 auto 12px;border:4px solid #f7f2dd}
 .portfolio-hero .perfil small{color:#fff}
-.portfolio-intro{padding:42px 24px;background:#e7eef8;color:#263348}
+.portfolio-intro{padding:42px 24px;background:#24324a;color:#edf2ff}
 .portfolio-intro-inner{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:32px;max-width:980px;margin:0 auto}
-.portfolio-intro .portfolio-eyebrow{color:#2f6fca}
+.portfolio-intro .portfolio-eyebrow{color:#9fc4ff}
 .portfolio-intro h2,.portfolio-section-heading h2{margin:8px 0 0;font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;font-weight:500;line-height:1.18}
-.portfolio-intro p{margin:0;color:#4d5a6b;font-size:.88rem;line-height:1.65}
+.portfolio-intro p{margin:0;color:#c6d0df;font-size:.88rem;line-height:1.65}
 .portfolio-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;justify-items:center;padding:24px max(24px,calc((100vw - 900px)/2));background:#292f31;color:#f6f1d8;text-align:center}
 .portfolio-highlights article{display:grid;gap:2px}
 .portfolio-highlights strong{color:var(--gold);font-family:Georgia,"Times New Roman",serif;font-size:1.6rem}
