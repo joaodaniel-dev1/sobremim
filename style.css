@@ -1312,15 +1312,46 @@ main:has(.portfolio-hero) {
 }
 
 .campus-banner {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
   width: 100%;
-  background: #dce8f5;
+  overflow: hidden;
+  place-items: center;
 }
 .campus-banner img {
+  position: absolute;
+  inset: 0;
   display: block;
-  width: min(90%, 880px);
+  width: 100%;
   height: 100%;
-  margin: 0 auto;
+  object-fit: cover;
   filter: brightness(0.5);
+}
+.campus-quote {
+  position: relative;
+  margin: 0;
+  padding: 32px 24px;
+  color: #b9dcff;
+  font-family: 'Spectral', serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+.campus-quote span {
+  display: block;
+}
+.campus-quote small {
+  display: block;
+  max-width: 900px;
+  margin: 24px auto 0;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 .portfolio-resume,
