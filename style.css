@@ -33,14 +33,13 @@ section{padding:48px 0;scroll-margin-top:80px}
 .area{padding:22px;transition:.2s}
 .area:hover{transform:translateY(-3px);border-color:#6475b7}
 .area-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#8b9cff20;color:var(--accent);font-weight:800}
+.num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#c78d2c22;color:var(--gold);font-weight:800}
 .tag{font-size:.75rem;color:var(--cyan);border:1px solid #72a7ff55;padding:4px 9px;border-radius:99px}
 .area h3{font-size:1.25rem;margin:14px 0 6px}
 .area p{color:var(--muted);margin:0 0 12px}
 .area details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
 .area summary{cursor:pointer;color:#dce5ff;font-weight:650}
 .area ul{padding-left:20px;color:var(--muted)}
-.outcome{margin-top:14px;padding:12px 14px;border-left:3px solid var(--green);background:#82ddb010;color:#d8f5e7;border-radius:0 10px 10px 0;font-size:.92rem}
 .timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .phase{padding:20px}
 .phase .date{color:var(--gold);font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
@@ -233,6 +232,28 @@ body{background:radial-gradient(ellipse at 80% -10%,#28356a 0,transparent 40%),v
 .ai-project-card p{margin:0 0 14px;color:var(--muted);font-size:.88rem;line-height:1.45}
 .ai-project-card a{margin-top:auto}
 .ai-project-card a:hover,.ai-source-link:hover{text-decoration:underline}
+
+.top{z-index:30;backdrop-filter:none}
+.menu-backdrop[hidden]{display:none!important}
+.menu-backdrop:not([hidden]){
+  position:fixed;z-index:19;inset:var(--menu-offset,72px) 0 auto;
+  height:calc(100dvh - var(--menu-offset,72px));display:block;
+  border:0;padding:0;background:rgba(8,14,28,.56);
+  animation:menu-backdrop-in .18s ease-out both
+}
+.principal>.menu-dropdown:not([hidden]){
+  position:fixed;z-index:20;top:var(--menu-offset,72px);right:auto;bottom:auto;left:0;
+  display:grid;align-content:start;width:min(320px,86vw);min-width:0;
+  height:calc(100dvh - var(--menu-offset,72px));overflow-y:auto;overscroll-behavior:contain;
+  padding:14px;border-radius:0 14px 0 0;
+  animation:menu-drawer-in .22s ease-out both
+}
+@media(max-width:760px){.top{position:relative;--menu-offset:56px}}
+@keyframes menu-drawer-in{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+@keyframes menu-backdrop-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .menu-backdrop:not([hidden]),.principal>.menu-dropdown:not([hidden]){animation:none}
+}
 @media(max-width:1000px){.ai-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.ai-project-grid{grid-template-columns:1fr}.ai-project-head{align-items:flex-start;flex-direction:column}}
 
@@ -250,16 +271,18 @@ main:has(.portfolio-hero){overflow-x:clip}
 .portfolio-hero .perfil{margin:0 auto}
 .portfolio-hero .foto{width:260px;height:260px;margin:0 auto 12px;border:4px solid #f7f2dd}
 .portfolio-hero .perfil small{color:#fff}
-.portfolio-intro{padding:42px 24px;background:#fffde8;color:#303638}
+.portfolio-intro{padding:42px 24px;background:#e7eef8;color:#263348}
 .portfolio-intro-inner{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:32px;max-width:980px;margin:0 auto}
-.portfolio-intro .portfolio-eyebrow{color:#8e7116}
+.portfolio-intro .portfolio-eyebrow{color:#2f6fca}
 .portfolio-intro h2,.portfolio-section-heading h2{margin:8px 0 0;font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;font-weight:500;line-height:1.18}
-.portfolio-intro p{margin:0;color:#505657;font-size:.88rem;line-height:1.65}
+.portfolio-intro p{margin:0;color:#4d5a6b;font-size:.88rem;line-height:1.65}
 .portfolio-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;justify-items:center;padding:24px max(24px,calc((100vw - 900px)/2));background:#292f31;color:#f6f1d8;text-align:center}
 .portfolio-highlights article{display:grid;gap:2px}
 .portfolio-highlights strong{color:var(--gold);font-family:Georgia,"Times New Roman",serif;font-size:1.6rem}
 .portfolio-highlights span{font-size:.75rem;letter-spacing:.06em}
 .portfolio-resume{padding-top:48px;padding-bottom:38px}
+.portfolio-publications{padding-top:30px;padding-bottom:40px}
+.publications-empty{padding:22px;border:1px dashed var(--line);border-radius:12px;background:var(--panel);color:var(--muted);font-size:.92rem}
 .portfolio-section-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}
 .portfolio-section-heading .portfolio-eyebrow{color:var(--cyan)}
 .portfolio-section-heading>a,.resume-card>a{color:var(--cyan);font-size:.86rem;font-weight:700;text-decoration:none}
@@ -275,11 +298,6 @@ main:has(.portfolio-hero){overflow-x:clip}
 @media(max-width:650px){.portfolio-hero{padding-top:38px;padding-bottom:42px}.portfolio-hero-inner{grid-template-columns:1fr;gap:26px}.portfolio-copy h1{font-size:clamp(2.25rem,12vw,3.2rem)}.portfolio-hero .perfil-area{max-width:300px}.portfolio-hero .foto{width:220px;height:220px}.portfolio-intro-inner{grid-template-columns:1fr;gap:18px}.portfolio-intro-inner>div{grid-column:auto}.portfolio-highlights{gap:10px;padding-top:20px;padding-bottom:20px}.portfolio-highlights strong{font-size:1.25rem}.portfolio-highlights span{font-size:.67rem}.resume-grid{grid-template-columns:1fr}.portfolio-section-heading{align-items:flex-start;flex-direction:column}}
 @media(max-width:650px){.portfolio-hero .perfil-area .foto{width:220px;height:220px}}
 
-@media(min-width:761px){
-  .principal>.menu-botao{display:none}
-  .principal>.menu-dropdown{position:static;display:flex!important;flex:0 0 100%;padding:0;border:0;background:transparent;box-shadow:none}
-  .principal>.menu-categorias[hidden]{display:flex!important}
-}
 @media(max-width:760px){
   .principal{flex-wrap:nowrap;gap:6px;padding-top:8px;padding-bottom:8px}
   .principal>.logo{font-size:1.12rem}
@@ -354,7 +372,6 @@ html{color-scheme:dark}
 :root[data-theme="claro"] .note{background:var(--panel)}
 :root[data-theme="claro"] .previa i{background:#b8c5d7}
 :root[data-theme="claro"] .previa i:first-child{background:#25324a}
-:root[data-theme="claro"] .outcome{background:#27805a12;color:#1f6547}
 :root[data-theme="claro"] .pill{color:var(--text);background:rgba(23,32,51,.04)}
 :root[data-theme="claro"] .weekly{background:var(--panel)}
 :root[data-theme="claro"] .weekly tr:last-child td{color:var(--text)}

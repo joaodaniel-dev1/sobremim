@@ -33,24 +33,33 @@ document.getElementById('menu').innerHTML = `
 <button type="button" data-theme-option="sistema" aria-label="Sistema" title="Sistema"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></button>
 <button type="button" data-theme-option="escuro" aria-label="Escuro" title="Escuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg></button>
 </div></div>
+<button type="button" class="menu-backdrop" id="menu-backdrop" aria-label="Fechar menu" hidden></button>
 <nav id="menu-links" class="menu-categorias menu-dropdown" aria-label="Navegação principal" hidden>${categorias.flatMap((c) => c.itens).map(([r,t]) => a(link(r), t, r === atual)).join('')}</nav>
 </div>
 `
 
 const menuToggle = document.getElementById('menu-toggle')
 const menuLinks = document.getElementById('menu-links')
+const menuBackdrop = document.getElementById('menu-backdrop')
+function definirMenu(aberto) {
+  menuToggle.setAttribute('aria-expanded', String(aberto))
+  const label = aberto ? 'Fechar menu' : 'Abrir menu'
+  menuToggle.setAttribute('aria-label', window.RoadmapI18n.translate(label, document.documentElement.lang === 'en' ? 'en' : 'pt'))
+  menuLinks.hidden = !aberto
+  menuBackdrop.hidden = !aberto
+}
 menuToggle?.addEventListener('click', () => {
   const aberto = menuToggle.getAttribute('aria-expanded') === 'true'
-  menuToggle.setAttribute('aria-expanded', String(!aberto))
-  const label = aberto ? 'Abrir menu' : 'Fechar menu'
-  menuToggle.setAttribute('aria-label', window.RoadmapI18n.translate(label, document.documentElement.lang === 'en' ? 'en' : 'pt'))
-  menuLinks.hidden = aberto
+  definirMenu(!aberto)
+})
+menuBackdrop?.addEventListener('click', () => definirMenu(false))
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menuToggle?.getAttribute('aria-expanded') === 'true') definirMenu(false)
 })
 document.addEventListener('roadmap-language-change', () => {
   if (!menuToggle) return
   const aberto = menuToggle.getAttribute('aria-expanded') === 'true'
-  const label = aberto ? 'Fechar menu' : 'Abrir menu'
-  menuToggle.setAttribute('aria-label', window.RoadmapI18n.translate(label, document.documentElement.lang === 'en' ? 'en' : 'pt'))
+  definirMenu(aberto)
 })
 
 const cartoes = document.getElementById('categorias')
