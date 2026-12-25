@@ -1557,6 +1557,13 @@ main:has(.portfolio-hero) {
 .resume-card p strong {
   color: var(--text);
 }
+.resume-tools {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
 .resume-card > a {
   display: inline-block;
   margin-top: 8px;
