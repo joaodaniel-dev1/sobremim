@@ -268,7 +268,7 @@ body{background:radial-gradient(ellipse at 80% -10%,#28356a 0,transparent 40%),v
 .portfolio-hero,.portfolio-intro,.portfolio-highlights{width:100%;margin-left:0}
 main:has(.portfolio-hero){width:100%;max-width:none;padding:0;overflow-x:clip}
 .portfolio-resume,.portfolio-publications,#categorias{width:100%;max-width:1180px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
-.portfolio-hero{position:relative;overflow:hidden;padding:54px max(24px,calc((100vw - 1180px)/2)) 60px;background:linear-gradient(110deg,#0b1020f2 0%,#10182ce8 50%,#16233dcc 100%)}
+.portfolio-hero{position:relative;overflow:hidden;padding:54px max(24px,calc((100vw - 1180px)/2)) 60px;background:linear-gradient(110deg,rgba(11,16,32,.74) 0%,rgba(16,24,44,.55) 50%,rgba(22,35,61,.4) 100%),url("../../public/fotos/ufmg-campus.jpg") center 56%/cover no-repeat}
 .portfolio-hero:before{position:absolute;inset:0;background:radial-gradient(ellipse at 77% 20%,#46638a55,transparent 52%);content:"";pointer-events:none}
 .portfolio-hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);align-items:center;gap:46px;max-width:1180px;margin:0 auto}
 .portfolio-copy{max-width:670px}
