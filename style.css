@@ -45,7 +45,7 @@ section{padding:48px 0;scroll-margin-top:80px}
 .area-open{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--cyan);font-size:.85rem;font-weight:700}
 .area-open b{font-size:1.2rem;line-height:1}
 .area[open] .area-open b{transform:rotate(45deg)}
-.area ul{padding:14px 24px 22px 40px;color:var(--muted)}
+.area ul{margin:0;padding:14px 24px 22px 40px;color:var(--muted)}
 .area li+li{margin-top:8px}
 .timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .phase{padding:20px}
