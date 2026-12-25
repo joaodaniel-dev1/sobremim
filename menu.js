@@ -6,7 +6,7 @@ const categorias = [
     ['calendario', 'Calendário'],
   ] },
   { nome: 'Prática', itens: [
-    ['projeto', 'Projeto'],
+    ['projetos', 'Projetos'],
     ['metas', 'Metas'],
   ] },
   { nome: 'Recursos', itens: [
