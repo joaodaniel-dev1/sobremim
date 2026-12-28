@@ -7,7 +7,7 @@
   --line: #293653;
   --accent: #a7b3f9;
   --cyan: #72a7ff;
-  --gold: #ffd27a;
+  --gold: #ffe2a7;
   --green: #82ddb0;
   --radius: 18px;
   --shadow: 0 18px 50px #0005;
@@ -1668,9 +1668,14 @@ main:has(.portfolio-hero) {
     grid-column: auto;
   }
   .portfolio-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+    justify-items: stretch;
     padding-top: 20px;
     padding-bottom: 20px;
+  }
+  .portfolio-highlights article:last-child {
+    grid-column: 1 / -1;
   }
   .portfolio-highlights strong {
     font-size: 1.25rem;
