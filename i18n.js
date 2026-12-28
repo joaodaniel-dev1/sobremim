@@ -133,6 +133,15 @@ const translations = {
   'Trocar foto': 'Change photo',
   'Clique para': 'Click to',
   'escolher sua foto': 'choose your photo',
+  'Disponível para projetos e oportunidades': 'Open to projects and opportunities',
+  'Vamos transformar uma ideia em uma solução confiável?':
+    "Let's turn an idea into a reliable solution?",
+  'Posso contribuir com aplicações web e APIs, priorizando testes, segurança e manutenção.':
+    'I can contribute to web applications and APIs, with a focus on testing, security, and maintainability.',
+  'Estou aberto a prestação de serviços, projetos freelance, colaborações e oportunidades de contratação.':
+    'I am open to freelance work, collaborations, service projects, and employment opportunities.',
+  'Redes sociais e contato': 'Social media and contact',
+  'E-mail': 'Email',
   'Minha foto': 'My photo',
   'Não consegui abrir essa imagem. Use JPG ou PNG.':
     'Could not open this image. Use a JPG or PNG file.',

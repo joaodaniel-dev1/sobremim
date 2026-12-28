@@ -1175,6 +1175,91 @@ body {
   left: 0;
   right: auto;
 }
+
+.portfolio-footer {
+  padding: clamp(42px, 7vw, 76px) 24px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+.portfolio-footer-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+.portfolio-footer-copy .portfolio-eyebrow {
+  color: var(--cyan);
+}
+.portfolio-footer-copy h2 {
+  max-width: 720px;
+  margin: 10px 0 16px;
+  font-family: 'Spectral', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+.portfolio-footer-copy p {
+  max-width: 720px;
+  margin: 10px 0;
+  color: var(--muted);
+}
+.portfolio-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.portfolio-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--text);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition:
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+.portfolio-social a:hover,
+.portfolio-social a:focus-visible {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+.portfolio-social-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  fill: currentColor;
+}
+.portfolio-email-icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+.portfolio-social-mark {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  flex: none;
+  place-items: center;
+  border-radius: 3px;
+  background: var(--cyan);
+  color: var(--panel);
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1;
+}
+@media (max-width: 650px) {
+  .portfolio-footer {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
 .portfolio-hero .perfil-area .perfil {
   margin: 0 auto;
 }
