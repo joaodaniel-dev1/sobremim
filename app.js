@@ -37,6 +37,50 @@ preferirClaro.addEventListener('change', () => {
   if (preferenciaTema === 'sistema') aplicarTema()
 })
 aplicarTema()
+
+if (
+  !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
+  'IntersectionObserver' in window
+) {
+  const elementosAnimados = document.querySelectorAll(
+    [
+      'main > section',
+      'main > div',
+      'main .card',
+      'main .area',
+      'main .phase',
+      'main .projectbox',
+      'main .note',
+      'main .stat',
+      'main .resume-card',
+      'main .resource',
+      'main .res',
+      'main .score',
+      'main .per',
+      'main .galeria-img',
+      'main .categoria',
+      'main .cartao',
+      'main .ai-project-card',
+      'main .campus-banner',
+    ].join(', '),
+  )
+  const observador = new IntersectionObserver(
+    (entradas, observer) => {
+      entradas.forEach((entrada) => {
+        if (!entrada.isIntersecting) return
+        entrada.target.classList.add('is-visible')
+        observer.unobserve(entrada.target)
+      })
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -24px 0px' },
+  )
+
+  elementosAnimados.forEach((elemento) => {
+    elemento.classList.add('motion-reveal')
+    observador.observe(elemento)
+  })
+}
+
 const traduzirUI = (texto) =>
   window.RoadmapI18n.translate(texto, document.documentElement.lang === 'en' ? 'en' : 'pt')
 

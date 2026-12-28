@@ -3,8 +3,8 @@ const categorias = [
   {
     nome: 'Planejamento de Estudos',
     imagem: {
-      src: 'areas/software-engineering.jpg',
-      alt: 'Código de programação em uma tela de computador',
+      src: 'fotos/planejamento_estudos.jpeg',
+      alt: 'Planejamento dos estudos',
     },
     itens: [
       ['ufmg', 'Grade'],
@@ -15,8 +15,8 @@ const categorias = [
   {
     nome: 'Práticas',
     imagem: {
-      src: 'areas/artificial-intelligence.jpg',
-      alt: 'Ilustração de inteligência artificial em um chip',
+      src: 'fotos/pratica.jpeg',
+      alt: 'Prática de programação',
     },
     itens: [
       ['projeto', 'Projetos'],
@@ -26,8 +26,8 @@ const categorias = [
   {
     nome: 'Recursos',
     imagem: {
-      src: 'areas/data-science.jpg',
-      alt: 'Painéis de dados e gráficos em uma tela',
+      src: 'fotos/recursos.jpeg',
+      alt: 'Recursos de estudo',
     },
     itens: [
       ['faculdev', 'Faculdev'],
