@@ -102,8 +102,10 @@ const translations = {
   'cada assunto precisa virar algo que você consiga explicar, implementar, testar e defender. O plano deve ser ajustado às datas reais das aulas e provas de 2027.':
     'Turn each topic into something you can explain, implement, test, and defend. Adjust the plan to the actual 2027 class and exam dates.',
   Plano: 'Plan',
+  'Planejamento de Estudos': 'Study Planning',
   'O que estudar e quando.': 'What to study and when.',
   Prática: 'Practice',
+  Práticas: 'Practices',
   'Como transformar estudo em resultado.': 'How to turn study into results.',
   Recursos: 'Resources',
   'Onde aprender mais.': 'Where to learn more.',
@@ -116,6 +118,7 @@ const translations = {
   Método: 'Method',
   'Ciclo de estudo e foco': 'Study and focus cycle',
   Projeto: 'Project',
+  Projetos: 'Projects',
   FinCore: 'FinCore',
   Metas: 'Goals',
   'Evidências de domínio': 'Evidence of mastery',

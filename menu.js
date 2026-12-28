@@ -1,7 +1,11 @@
 // Edite aqui o menu e os cartões da página inicial
 const categorias = [
   {
-    nome: 'Plano',
+    nome: 'Planejamento de Estudos',
+    imagem: {
+      src: 'areas/software-engineering.jpg',
+      alt: 'Código de programação em uma tela de computador',
+    },
     itens: [
       ['ufmg', 'Grade'],
       ['areas', 'Áreas'],
@@ -9,18 +13,25 @@ const categorias = [
     ],
   },
   {
-    nome: 'Prática',
+    nome: 'Práticas',
+    imagem: {
+      src: 'areas/artificial-intelligence.jpg',
+      alt: 'Ilustração de inteligência artificial em um chip',
+    },
     itens: [
-      ['projeto', 'Projeto'],
+      ['projeto', 'Projetos'],
       ['metas', 'Metas'],
     ],
   },
   {
     nome: 'Recursos',
+    imagem: {
+      src: 'areas/data-science.jpg',
+      alt: 'Painéis de dados e gráficos em uma tela',
+    },
     itens: [
       ['faculdev', 'Faculdev'],
       ['materiais', 'Materiais'],
-      ['fotos', 'Fotos'],
     ],
   },
 ]
@@ -131,7 +142,7 @@ if (cartoes)
   cartoes.innerHTML = categorias
     .map(
       (c) =>
-        `<section class="categoria"><h2>${c.nome}</h2><div class="cartoes">${c.itens
+        `<section class="categoria"><div class="categoria-cabecalho"><img class="categoria-imagem" src="${c.imagem.src}" alt="${c.imagem.alt}" /><h2>${c.nome}</h2></div><div class="cartoes">${c.itens
           .filter(([r]) => r !== 'ufmg')
           .map(
             ([r, t]) =>
