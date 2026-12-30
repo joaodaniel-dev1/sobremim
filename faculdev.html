@@ -2,8 +2,11 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Faculdev · Roadmap 2027</title>
+    <meta name="description" content="Faculdev: Portfólio e roadmap de estudos de um estudante de Ciência da Computação na UFMG." />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body data-pagina="faculdev">
@@ -12,7 +15,6 @@
       <section id="faculdev">
         <div class="section-head">
           <div>
-            <div class="kicker">Recursos</div>
             <h2>Arsenal Faculdev</h2>
           </div>
         </div>
@@ -57,8 +59,8 @@
         </div>
       </section>
     </main>
-    <script src="i18n.js"></script>
-    <script src="menu.js"></script>
-    <script src="app.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="menu.js" defer></script>
+    <script src="app.js?v=20261229" defer></script>
   </body>
 </html>

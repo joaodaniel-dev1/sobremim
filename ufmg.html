@@ -2,8 +2,11 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Grade do Curso · Roadmap 2027</title>
+    <meta name="description" content="Grade do Curso: Portfólio e roadmap de estudos de um estudante de Ciência da Computação na UFMG." />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body data-pagina="ufmg">
@@ -12,14 +15,13 @@
       <section id="ufmg">
         <div class="section-head curriculo-head">
           <div>
-            <div class="kicker">Ciência da Computação · UFMG</div>
             <h2>Grade do Curso</h2>
           </div>
         </div>
         <div class="curriculo-acoes">
           <a
             class="curriculo-link"
-            href="https://virtual.ufmg.br/minhasturmas/"
+            href="https://sistemas.ufmg.br/idp/login.jsp"
             target="_blank"
             rel="noopener noreferrer"
             ><b>Acessar Moodle UFMG</b></a
@@ -628,8 +630,8 @@
         </div>
       </section>
     </main>
-    <script src="i18n.js"></script>
-    <script src="menu.js"></script>
-    <script src="app.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="menu.js" defer></script>
+    <script src="app.js?v=20261229" defer></script>
   </body>
 </html>

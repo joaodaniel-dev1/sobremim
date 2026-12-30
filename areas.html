@@ -2,8 +2,11 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Áreas Que Preciso Dominar! · Roadmap 2027</title>
+    <meta name="description" content="Áreas Que Preciso Dominar!: Portfólio e roadmap de estudos de um estudante de Ciência da Computação na UFMG." />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body data-pagina="areas">
@@ -18,7 +21,7 @@
           <div class="grid areas-grid">
             <details class="area" name="areas">
               <summary>
-                <img class="area-image" src="areas/software-engineering.jpg" alt="" />
+                <img loading="lazy" decoding="async" class="area-image" src="areas/software-engineering.webp" alt="" />
                 <h3>Engenharia de Software <span class="tag">Base fundamental</span></h3>
                 <span class="area-open" aria-hidden="true"><b aria-hidden="true">+</b></span>
               </summary>
@@ -42,7 +45,7 @@
             </details>
             <details class="area" name="areas">
               <summary>
-                <img class="area-image" src="areas/artificial-intelligence.jpg" alt="" />
+                <img loading="lazy" decoding="async" class="area-image" src="areas/artificial-intelligence.webp" alt="" />
                 <h3>Inteligência Artificial e Machine Learning</h3>
                 <span class="area-open" aria-hidden="true"><b aria-hidden="true">+</b></span>
               </summary>
@@ -64,7 +67,7 @@
             </details>
             <details class="area" name="areas">
               <summary>
-                <img class="area-image" src="areas/cybersecurity.jpg" alt="" />
+                <img loading="lazy" decoding="async" class="area-image" src="areas/cybersecurity.webp" alt="" />
                 <h3>Cibersegurança</h3>
                 <span class="area-open" aria-hidden="true"><b aria-hidden="true">+</b></span>
               </summary>
@@ -92,7 +95,7 @@
             </details>
             <details class="area" name="areas">
               <summary>
-                <img class="area-image" src="areas/data-science.jpg" alt="" />
+                <img loading="lazy" decoding="async" class="area-image" src="areas/data-science.webp" alt="" />
                 <h3>Engenharia de Dados e Ciência de Dados</h3>
                 <span class="area-open" aria-hidden="true"><b aria-hidden="true">+</b></span>
               </summary>
@@ -111,7 +114,7 @@
             </details>
             <details class="area" name="areas">
               <summary>
-                <img class="area-image" src="areas/cloud-devops.jpg" alt="" />
+                <img loading="lazy" decoding="async" class="area-image" src="areas/cloud-devops.webp" alt="" />
                 <h3>Cloud Computing, DevOps e SRE</h3>
                 <span class="area-open" aria-hidden="true"><b aria-hidden="true">+</b></span>
               </summary>
@@ -131,7 +134,7 @@
             </details>
             <details class="area" name="areas">
               <summary>
-                <img class="area-image" src="areas/embedded-robotics.svg" alt="" />
+                <img loading="lazy" decoding="async" class="area-image" src="areas/embedded-robotics.svg" alt="" />
                 <h3>Sistemas Embarcados e Robótica</h3>
                 <span class="area-open" aria-hidden="true"><b aria-hidden="true">+</b></span>
               </summary>
@@ -156,8 +159,8 @@
         </div>
       </section>
     </main>
-    <script src="i18n.js"></script>
-    <script src="menu.js"></script>
-    <script src="app.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="menu.js" defer></script>
+    <script src="app.js?v=20261229" defer></script>
   </body>
 </html>

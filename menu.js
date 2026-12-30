@@ -3,7 +3,7 @@ const categorias = [
   {
     nome: 'Planejamento de Estudos',
     imagem: {
-      src: 'fotos/planejamento_estudos.jpeg',
+      src: 'fotos/planejamento_estudos.webp',
       alt: 'Planejamento dos estudos',
     },
     itens: [
@@ -15,7 +15,7 @@ const categorias = [
   {
     nome: 'Práticas',
     imagem: {
-      src: 'fotos/pratica.jpeg',
+      src: 'fotos/pratica.webp',
       alt: 'Prática de programação',
     },
     itens: [
@@ -26,7 +26,7 @@ const categorias = [
   {
     nome: 'Recursos',
     imagem: {
-      src: 'fotos/recursos.jpeg',
+      src: 'fotos/recursos.webp',
       alt: 'Recursos de estudo',
     },
     itens: [
@@ -142,7 +142,7 @@ if (cartoes)
   cartoes.innerHTML = categorias
     .map(
       (c) =>
-        `<section class="categoria"><div class="categoria-cabecalho"><img class="categoria-imagem" src="${c.imagem.src}" alt="${c.imagem.alt}" /><h2>${c.nome}</h2></div><div class="cartoes">${c.itens
+        `<section class="categoria"><div class="categoria-cabecalho"><img loading="lazy" decoding="async" class="categoria-imagem" src="${c.imagem.src}" alt="${c.imagem.alt}" /><h2>${c.nome}</h2></div><div class="cartoes">${c.itens
           .filter(([r]) => r !== 'ufmg')
           .map(
             ([r, t]) =>

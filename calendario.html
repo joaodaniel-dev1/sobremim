@@ -2,8 +2,11 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Calendário · Roadmap 2027</title>
+    <meta name="description" content="Calendário: Portfólio e roadmap de estudos de um estudante de Ciência da Computação na UFMG." />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body data-pagina="calendario">
@@ -13,85 +16,195 @@
         <div class="wrap">
           <div class="section-head">
             <div>
-              <div class="kicker"></div>
               <h2>Calendário de 2027</h2>
             </div>
           </div>
           <div class="timeline">
             <div class="phase">
-              <div class="date">Janeiro–Fevereiro</div>
-              <h3>Diagnóstico e fundamentos</h3>
+              <div class="date">Janeiro</div>
+              <h3>Base completa de C++</h3>
               <ul>
-                <li>Diagnóstico de C, Python, matemática e inglês.</li>
-                <li>Revisão de Git, Linux e depuração.</li>
-                <li>Primeiro motor de transações em C.</li>
-                <li>README inicial em inglês.</li>
+                <li>Lógica: variáveis, tipos, operadores, entrada e saída.</li>
+                <li>Controle: condicionais, loops, funções e escopo.</li>
+                <li>Memória: ponteiros, referências, arrays e alocação dinâmica.</li>
+                <li>OO em C++: classes, construtores, herança e polimorfismo.</li>
+                <li>STL: vector, string, map, set, unordered_map e iteradores.</li>
+                <li>Compiladores, GDB, Valgrind, exceções e gerenciamento de erros.</li>
+                <li>Baixo nível: binário, hexadecimal, registradores e pilha em laboratório.</li>
+                <li>Projeto mensal: motor de tarefas ou arquivo binário em C++.</li>
               </ul>
             </div>
             <div class="phase">
-              <div class="date">Março–Abril</div>
-              <h3>Integração com a UFMG</h3>
+              <div class="date">Fevereiro</div>
+              <h3>Lógica, Java e algoritmos</h3>
               <ul>
-                <li>PDS II, Sistemas Lógicos, Matemática Discreta e Cálculo I.</li>
-                <li>Exercícios e provas com revisão semanal.</li>
-                <li>Arquitetura inicial e testes do projeto.</li>
-                <li>Contato com extensão e grupos.</li>
+                <li>Java: sintaxe, JVM, tipos primitivos, classes e pacotes.</li>
+                <li>OO completa: interfaces, abstração, composição e generics.</li>
+                <li>Collections: List, Set, Map, Queue e streams.</li>
+                <li>Recursão, listas encadeadas, pilhas e filas.</li>
+                <li>Árvores binárias, busca, ordenação e complexidade Big-O.</li>
+                <li>Exceções, arquivos, testes JUnit e Maven/Gradle.</li>
+                <li>Resolva problemas diariamente em C++ e Java.</li>
+                <li>Projeto mensal: estrutura de dados com testes e benchmark.</li>
               </ul>
             </div>
             <div class="phase">
-              <div class="date">Maio–Junho</div>
-              <h3>Backend e dados</h3>
+              <div class="date">Março</div>
+              <h3>Matemática, Cálculo I e provas da UFMG</h3>
               <ul>
-                <li>HTTP, API REST e FastAPI.</li>
-                <li>SQL e PostgreSQL.</li>
-                <li>Autenticação, validação e testes.</li>
-                <li>Backend funcional integrado ao projeto.</li>
+                <li>Conjuntos, relações, funções, indução e demonstrações.</li>
+                <li>Combinatória, contagem, probabilidades discretas e grafos.</li>
+                <li>Cálculo I: funções, limites, continuidade e derivadas.</li>
+                <li>Regras de derivação, máximos, mínimos e problemas de otimização.</li>
+                <li>Integrais definidas e indefinidas, áreas e técnicas básicas.</li>
+                <li>Séries, sequências e aplicações a crescimento e custo computacional.</li>
+                <li>Álgebra booleana, portas lógicas e circuitos combinacionais.</li>
+                <li>Multiplexadores, decodificadores, somadores e flip-flops.</li>
+                <li>Máquinas de estados, registradores e arquitetura básica.</li>
+                <li>Faça listas por assunto e revise os erros com resolução completa.</li>
+                <li>Resolva provas antigas da UFMG com tempo marcado toda semana.</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <div class="date">Abril</div>
+              <h3>Algoritmos e estruturas de dados avançadas</h3>
+              <ul>
+                <li>Árvores AVL, red-black e heaps: rotações, invariantes e operações.</li>
+                <li>Tabelas hash: funções hash, colisões e análise de desempenho.</li>
+                <li>Grafos: BFS, DFS, Dijkstra, caminhos mínimos e componentes.</li>
+                <li>Árvores geradoras mínimas e ordenação topológica.</li>
+                <li>Dividir e conquistar, algoritmos gulosos e backtracking.</li>
+                <li>Programação dinâmica: estados, recorrências e reconstrução de solução.</li>
+                <li>Análise assintótica Θ, O, Ω e complexidade amortizada.</li>
+                <li>Implemente e teste estruturas em C++ e Java; compare custo e memória.</li>
+                <li>Resolva problemas de prova e entrevista, explicando a solução e seus trade-offs.</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <div class="date">Maio</div>
+              <h3>Engenharia de software na prática</h3>
+              <ul>
+                <li>Requisitos, casos de uso, histórias, critérios de aceite e rastreabilidade.</li>
+                <li>Modelagem UML com PlantUML; diagramas de contexto, sequência e classes.</li>
+                <li>Arquitetura em camadas, hexagonal, MVC e limites entre módulos.</li>
+                <li>Princípios SOLID, coesão, acoplamento, refatoração e padrões de projeto.</li>
+                <li>Git e GitHub: branches curtas, pull requests, code review e resolução de conflitos.</li>
+                <li>Testes JUnit, Mockito, integração, contrato e ponta a ponta; pirâmide de testes.</li>
+                <li>Maven ou Gradle para build e dependências; versionamento semântico e changelog.</li>
+                <li>SonarQube/ESLint, formatador, análise estática e revisão de dependências.</li>
+                <li>GitHub Actions para build, testes, qualidade e publicação automatizada.</li>
+                <li>Issues e Kanban com GitHub Projects ou Jira; estimativa, entregas pequenas e retrospectiva.</li>
+                <li>Registre decisões técnicas (ADR), documentação, riscos e instruções para executar o projeto.</li>
+                <li>Projeto mensal em equipe: planejar, implementar, revisar, testar e entregar uma versão utilizável.</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <div class="date">Junho</div>
+              <h3>Ferramentas essenciais do dia a dia</h3>
+              <ul>
+                <li>Linux e shell: navegação, permissões, processos, pipes, grep, find e scripts Bash.</li>
+                <li>Git avançado: rebase, cherry-pick, bisect, stash, tags e recuperação de alterações.</li>
+                <li>IDE: VS Code ou IntelliJ; depurador, breakpoints, inspeção e refatorações seguras.</li>
+                <li>Build nativo: CMake para C++ e Maven/Gradle para Java; entender logs e dependências.</li>
+                <li>Docker: imagens, volumes, redes e Docker Compose para ambiente local reproduzível.</li>
+                <li>Postman ou Insomnia para testar APIs; curl para depurar requisições HTTP.</li>
+                <li>SQL com PostgreSQL e DBeaver; consultas, esquema, índices e migrações.</li>
+                <li>JUnit/Pytest, linters e formatadores integrados ao editor e ao pipeline.</li>
+                <li>Prática: documente os comandos, automatize tarefas repetitivas e entregue o projeto em ambiente limpo.</li>
               </ul>
             </div>
             <div class="phase">
               <div class="date">Julho</div>
-              <h3>Auditoria intermediária</h3>
+              <h3>Python, backend e bancos de dados</h3>
               <ul>
-                <li>Refatoração e revisão técnica.</li>
-                <li>Benchmark e correção de falhas.</li>
-                <li>Currículo, GitHub e entrevistas.</li>
-                <li>Relatório do primeiro semestre.</li>
+                <li>Python: tipagem, pacotes, asyncio e profiling.</li>
+                <li>HTTP, REST, JSON, cookies, headers e códigos de status.</li>
+                <li>FastAPI: rotas, modelos, dependências e OpenAPI.</li>
+                <li>SQL: joins, índices, transações, views e planos de execução.</li>
+                <li>PostgreSQL, migrações e modelagem normalizada.</li>
+                <li>Autenticação, OAuth, JWT, sessões e autorização por função.</li>
+                <li>Validação de entrada, erros seguros e testes de API.</li>
+                <li>Projeto mensal: API completa, banco e observabilidade básica.</li>
               </ul>
             </div>
             <div class="phase">
-              <div class="date">Agosto–Setembro</div>
-              <h3>Sistemas e confiabilidade</h3>
+              <div class="date">Agosto</div>
+              <h3>Desenvolvimento seguro e ataques atuais</h3>
               <ul>
-                <li>Transações, índices e concorrência.</li>
-                <li>Consistência e idempotência.</li>
-                <li>Testes de falha e segurança.</li>
-                <li>Relatório de desempenho.</li>
+                <li>OWASP Top 10 2025: acesso, misconfiguração e injection.</li>
+                <li>Supply chain: dependências, SBOM e assinatura de artefatos.</li>
+                <li>Criptografia: hashing, KDF, TLS e gerenciamento de chaves.</li>
+                <li>Threat modeling, validação e controle de erros.</li>
+                <li>Segurança em secrets, CI/CD e contêineres.</li>
+                <li>Labs: SQLi, XSS, IDOR, SSRF e CSRF em ambiente isolado.</li>
+                <li>Estudo de ransomware, credenciais vazadas e ataques à nuvem.</li>
+                <li>Audite seu projeto com SAST, DAST e dependências.</li>
               </ul>
             </div>
             <div class="phase">
-              <div class="date">Outubro–Novembro</div>
-              <h3>Infraestrutura e aprofundamento</h3>
+              <div class="date">Setembro</div>
+              <h3>Sistemas, redes e resposta a incidentes</h3>
               <ul>
-                <li>Docker, Linux e redes.</li>
-                <li>CI/CD, deploy e observabilidade.</li>
-                <li>Filas e sistemas distribuídos introdutórios.</li>
-                <li>Experimento controlado com IA.</li>
+                <li>Sistemas: processos, threads, memória, I/O e concorrência.</li>
+                <li>Linux: permissões, shell, sockets, systemd e tracing.</li>
+                <li>Redes: TCP/IP, DNS, TLS, NAT, VPN e firewalls.</li>
+                <li>Logs estruturados, SIEM, métricas e alertas úteis.</li>
+                <li>Detecte movimentação lateral e exfiltração em laboratórios.</li>
+                <li>Procedimentos: contenção, erradicação e recuperação.</li>
+                <li>Análise de malware seguro em VM isolada.</li>
+                <li>Escreva um post mortem sem expor dados sensíveis.</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <div class="date">Outubro</div>
+              <h3>Infraestrutura, nuvem e confiabilidade</h3>
+              <ul>
+                <li>Docker: imagens, volumes, redes e containers mínimos.</li>
+                <li>Kubernetes: pods, serviços, ingress, HPA e RBAC.</li>
+                <li>Cloud: IAM, identidade, rede, logs e secrets.</li>
+                <li>Terraform e princípios de infraestrutura como código.</li>
+                <li>GitHub Actions: build, testes, segurança e deploy.</li>
+                <li>Observabilidade: logs, métricas, tracing e SLO.</li>
+                <li>Resiliência: retries, circuit breakers e rollback.</li>
+                <li>Faça um deploy seguro com testes e recuperação.</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <div class="date">Novembro</div>
+              <h3>IA avançada aplicada e segura</h3>
+              <ul>
+                <li>Python científico: NumPy, Pandas e fundamentos de ML.</li>
+                <li>Aprendizado supervisionado, validação e métricas.</li>
+                <li>Redes neurais, embeddings e modelos transformer.</li>
+                <li>RAG: chunking, busca vetorial, reranking e citações.</li>
+                <li>Agentes: planejamento, ferramentas e execução limitada.</li>
+                <li>Prompt injection, jailbreak, leakage e envenenamento de dados.</li>
+                <li>Guardrails, avaliação automática e observabilidade de LLM.</li>
+                <li>Projeto seguro: assistente que usa dados internos com testes.</li>
               </ul>
             </div>
             <div class="phase">
               <div class="date">Dezembro</div>
-              <h3>Consolidação e portfólio</h3>
+              <h3>Preparação profissional e consolidação</h3>
               <ul>
-                <li>Auditoria final e documentação.</li>
-                <li>Demo técnica e apresentação em inglês.</li>
-                <li>Simulação de entrevistas.</li>
-                <li>Plano de evolução para 2028.</li>
+                <li>Integre C++, Java, backend, nuvem, segurança e IA em um projeto.</li>
+                <li>Arquitetura, README, licenças, testes e benchmark.</li>
+                <li>Documente decisões, riscos, limites e recuperação.</li>
+                <li>Pratique demonstração técnica em inglês.</li>
+                <li>Estruturas de dados, algoritmos e problemas estilo entrevista.</li>
+                <li>Simule entrevistas comportamentais com STAR.</li>
+                <li>Revisite todas as provas antigas da UFMG estudadas.</li>
+                <li>Monte metas, contribuições open source e plano para 2028.</li>
               </ul>
             </div>
             <div class="phase">
               <div class="date">Regra permanente</div>
-              <h3>Universidade em primeiro plano</h3>
+              <h3>Inglês diário e universidade</h3>
               <ul>
+                <li>Inglês todos os dias: vocabulário, listening, leitura e speaking.</li>
+                <li>Resuma documentação técnica e explique código em inglês.</li>
+                <li>Assista conteúdo técnico sem legenda e converse uma vez por dia.</li>
+                <li>Mantenha um registro em inglês do que aprendeu.</li>
                 <li>O calendário deve acompanhar o calendário acadêmico oficial.</li>
                 <li>Em semanas de prova, reduzir o tempo de projeto.</li>
                 <li>Não sacrificar sono nem qualidade de aprendizagem.</li>
@@ -102,8 +215,8 @@
         </div>
       </section>
     </main>
-    <script src="i18n.js"></script>
-    <script src="menu.js"></script>
-    <script src="app.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="menu.js" defer></script>
+    <script src="app.js?v=20261229" defer></script>
   </body>
 </html>

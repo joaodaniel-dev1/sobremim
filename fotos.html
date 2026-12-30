@@ -2,8 +2,11 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Fotos · Roadmap 2027</title>
+    <meta name="description" content="Fotos: Portfólio e roadmap de estudos de um estudante de Ciência da Computação na UFMG." />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body data-pagina="fotos">
@@ -12,33 +15,33 @@
       <section>
         <h2>Fotos</h2>
         <div class="galeria">
-          <img
+          <img loading="lazy" decoding="async"
             class="galeria-img"
-            src="fotos/planejamento_estudos.jpeg"
+            src="fotos/planejamento_estudos.webp"
             alt="Planejamento dos estudos"
           />
-          <img
+          <img loading="lazy" decoding="async"
             class="galeria-img"
-            src="fotos/pratica.jpeg"
+            src="fotos/pratica.webp"
             alt="Prática de programação"
           />
-          <img
+          <img loading="lazy" decoding="async"
             class="galeria-img"
-            src="fotos/recursos.jpeg"
+            src="fotos/recursos.webp"
             alt="Recursos de estudo"
           />
-          <img
+          <img loading="lazy" decoding="async"
             class="galeria-img"
-            src="fotos/predio-50-anos-dcc-2026.jpg"
+            src="fotos/predio-50-anos-dcc-2026.webp"
             alt="Prédio do Departamento de Ciência da Computação da UFMG"
           />
-          <img class="galeria-img" src="fotos/ufmg-campus.jpg" alt="Campus da UFMG" />
-          <img class="galeria-img" src="fotos/perfil.jpg" alt="Foto de perfil" />
+          <img loading="lazy" decoding="async" class="galeria-img" src="fotos/ufmg-campus.webp" alt="Campus da UFMG" />
+          <img loading="lazy" decoding="async" class="galeria-img" src="fotos/perfil.webp" alt="Foto de perfil" />
         </div>
       </section>
     </main>
-    <script src="i18n.js"></script>
-    <script src="menu.js"></script>
-    <script src="app.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="menu.js" defer></script>
+    <script src="app.js?v=20261229" defer></script>
   </body>
 </html>

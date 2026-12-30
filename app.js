@@ -12,6 +12,48 @@ const gravar = (k, v) => {
 }
 const $ = (s) => document.querySelector(s)
 
+// Fundo ambiente suave em todas as páginas
+if (!document.querySelector('.ambient-background')) {
+  const ambiente = document.createElement('div')
+  ambiente.className = 'ambient-background'
+  ambiente.setAttribute('aria-hidden', 'true')
+  ambiente.innerHTML = '<span></span><span></span><span></span>'
+  document.body.prepend(ambiente)
+
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const movimentos = [
+      ['translate3d(0, 0, 0) scale(1)', 'translate3d(18vw, 12vh, 0) scale(1.12)'],
+      ['translate3d(0, 0, 0) scale(1)', 'translate3d(-16vw, -10vh, 0) scale(0.88)'],
+      ['translate3d(0, 0, 0) scale(1)', 'translate3d(-8vw, 24vh, 0) scale(1.18)'],
+    ]
+    ;[...ambiente.children].forEach((orb, index) => {
+      orb.animate(
+        movimentos[index].map((transform) => ({ transform })),
+        {
+          duration: 16000 + index * 4000,
+          direction: 'alternate',
+          easing: 'ease-in-out',
+          iterations: Infinity,
+        },
+      )
+    })
+
+    const inicioAmbiental = performance.now()
+    const moverAmbiente = (agora) => {
+      const tempo = ((agora - inicioAmbiental) / 1000) % 24
+      const ondas = ambiente.querySelectorAll('span')
+      ondas.forEach((orb, index) => {
+        const fase = tempo * (0.24 + index * 0.04) + index * 2.1
+        const x = Math.sin(fase) * (10 + index * 4)
+        const y = Math.cos(fase * 0.8) * (7 + index * 3)
+        orb.style.transform = `translate3d(${x}vw, ${y}vh, 0) scale(${1 + Math.sin(fase * 0.6) * 0.08})`
+      })
+      requestAnimationFrame(moverAmbiente)
+    }
+    requestAnimationFrame(moverAmbiente)
+  }
+}
+
 // Tema claro/escuro com preferência salva
 const preferenciaTemaSalva = ler('tema', 'sistema')
 let preferenciaTema = ['claro', 'escuro', 'sistema'].includes(preferenciaTemaSalva)
@@ -162,7 +204,7 @@ if ($('#arquivo')) {
     img.hidden = true
     $('#vazia').hidden = false
   }
-  img.src = salva || 'fotos/perfil.jpg'
+  img.src = salva || 'fotos/perfil.webp'
   $('#arquivo').onchange = async (e) => {
     try {
       const b = await createImageBitmap(e.target.files[0])
