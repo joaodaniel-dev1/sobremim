@@ -2579,3 +2579,13 @@ details.area summary .tag,
 details.area summary span {
   color: #9cc0ff;
 }
+
+/* Vagas e projetos */
+.vagas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 40px; }
+.vaga { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.vaga img { width: 100%; height: 130px; object-fit: cover; border-radius: 10px; }
+.vaga a { color: var(--cyan); }
+.vaga-google { grid-column: 1 / -1; }
+.vaga-google img { max-width: 360px; }
+.slot { border-style: dashed; }
+.slot dd { margin: 4px 0 14px; min-height: 28px; border-bottom: 1px solid var(--line); }
